@@ -6,6 +6,7 @@
 
 <div align='center'>
 <a href="https://trendshift.io/repositories/2415" target="_blank"><img src="https://trendshift.io/api/badge/repositories/2415" alt="Mintplex-Labs%2Fanything-llm | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+  <a href="https://docs.skia.ca/integrations/anythingllm" target="_blank"><img src="https://skia.ca/badge/works-with-skia.svg" alt="Works with SKIA" style="width: auto; height: 55px;" width="auto" height="55"></a>
 </div>
 
 <p align="center">
